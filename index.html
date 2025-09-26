@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sreedevi M - Full-Stack Developer</title>
+    <!-- Use Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1E293B; /* Dark Navy */
+            color: #F8FAFC; /* Light Gray */
+        }
+        .text-accent {
+            color: #FB923C; /* Bright Orange */
+        }
+        .bg-card {
+            background-color: #FFFFFF;
+            color: #1E293B;
+        }
+        .bg-card-dark {
+            background-color: #1e293b;
+        }
+        .text-secondary {
+            color: #64748B; /* Medium Gray */
+        }
+        .cursor::after {
+            content: '|';
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink {
+            from, to { color: transparent; }
+            50% { color: #FB923C; }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+    <!-- Sticky Header Navigation -->
+    <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-sm shadow-lg">
+        <nav class="container mx-auto px-6 lg:px-8 py-4 flex items-center justify-between">
+            <a href="#" class="text-2xl font-bold text-accent">Sreedevi M</a>
+            <div class="space-x-4 hidden md:flex">
+                <a href="#about" class="hover:text-accent transition-colors">About</a>
+                <a href="#projects" class="hover:text-accent transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+                <a href="#" class="bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition-colors">
+                    Download Resume
+                </a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-2xl" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden md:hidden fixed inset-0 bg-slate-900 z-40 p-6 flex flex-col items-center justify-center">
+            <button class="absolute top-4 right-4 text-3xl" onclick="toggleMenu()">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="#about" class="text-4xl py-4 hover:text-accent transition-colors" onclick="toggleMenu()">About</a>
+            <a href="#projects" class="text-4xl py-4 hover:text-accent transition-colors" onclick="toggleMenu()">Projects</a>
+            <a href="#contact" class="text-4xl py-4 hover:text-accent transition-colors" onclick="toggleMenu()">Contact</a>
+            <a href="#" class="mt-8 bg-orange-500 text-white px-6 py-3 rounded-lg hover:bg-orange-600 transition-colors text-xl">
+                Download Resume
+            </a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 lg:px-8 py-12">
+
+        <!-- 🏠 Home/Hero Section -->
+        <section id="hero" class="min-h-screen flex flex-col items-center justify-center text-center">
+            <div class="max-w-4xl space-y-6">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">
+                    Hi, I'm <span class="text-accent">Sreedevi M</span>.
+                </h1>
+                <p class="text-2xl md:text-4xl text-white font-medium">
+                    <span id="typing-text" class="cursor"></span>
+                </p>
+                <p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto">
+                    A passionate full-stack developer who loves turning wild ideas into pixel-perfect reality.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4 pt-4">
+                    <a href="#projects" class="bg-orange-500 text-white px-8 py-3 rounded-lg font-semibold shadow-lg hover:bg-orange-600 transition-colors transform hover:scale-105">
+                        View My Work
+                    </a>
+                    <a href="#contact" class="bg-transparent border-2 border-orange-500 text-orange-500 px-8 py-3 rounded-lg font-semibold shadow-lg hover:bg-orange-500 hover:text-white transition-colors transform hover:scale-105">
+                        Let's Build Something
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 👨‍💻 About Section -->
+        <section id="about" class="py-20 md:py-24">
+            <div class="bg-card dark:bg-slate-800 shadow-lg rounded-xl p-8 md:p-12">
+                <h2 class="text-4xl font-bold mb-4 text-center text-slate-900 dark:text-white">The Human Behind the Code</h2>
+                <div class="flex flex-col lg:flex-row items-center lg:space-x-12">
+                    <div class="flex-shrink-0 mb-8 lg:mb-0">
+                        <img src="https://placehold.co/250x250/2E2E2E/FFFFFF?text=Photo" alt="Sreedevi M" class="w-60 h-60 rounded-full object-cover border-4 border-accent">
+                    </div>
+                    <div class="space-y-6">
+                        <p class="text-lg text-slate-700 dark:text-slate-300">
+                            Hey there! I'm Sreedevi M a passionate full-stack developer who loves turning wild ideas into pixel-perfect reality. Currently crushing my BTech (Class of 2028), but I've been coding since before it was cool to have "developer" in your bio.
+                        </p>
+                        <p class="text-lg text-slate-700 dark:text-slate-300">
+                            My superpower? Building seamless web experiences that make users go "wow, that just works!" From crafting responsive frontends with React and Vue to architecting robust backends with Python and Django, I speak fluent code in multiple dialects.
+                        </p>
+                        <p class="text-lg text-slate-700 dark:text-slate-300">
+                            When I'm not debugging at 2 AM (okay, maybe I am), you'll find me exploring the latest web technologies, creating digital designs in Illustrator, or helping teams bring their visions to life through clear communication and solid project management.
+                        </p>
+                        <p class="text-lg text-slate-700 dark:text-slate-300">
+                            I believe great software isn't just about clean code – it's about solving real problems for real people. Ready to build something amazing together?
+                        </p>
+
+                        <!-- Skills Grid -->
+                        <h3 class="text-2xl font-semibold mt-10 text-slate-900 dark:text-white">My Technical Toolbox</h3>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <div class="bg-slate-100 dark:bg-slate-700 p-4 rounded-lg text-center font-medium shadow-sm hover:scale-105 transition-transform">
+                                <i class="fab fa-react text-blue-500 mb-2 text-3xl"></i>
+                                <p>React.js</p>
+                            </div>
+                            <div class="bg-slate-100 dark:bg-slate-700 p-4 rounded-lg text-center font-medium shadow-sm hover:scale-105 transition-transform">
+                                <i class="fab fa-vuejs text-green-500 mb-2 text-3xl"></i>
+                                <p>Vue.js</p>
+                            </div>
+                            <div class="bg-slate-100 dark:bg-slate-700 p-4 rounded-lg text-center font-medium shadow-sm hover:scale-105 transition-transform">
+                                <i class="fab fa-python text-yellow-500 mb-2 text-3xl"></i>
+                                <p>Python</p>
+                            </div>
+                            <div class="bg-slate-100 dark:bg-slate-700 p-4 rounded-lg text-center font-medium shadow-sm hover:scale-105 transition-transform">
+                                <i class="fas fa-database text-purple-500 mb-2 text-3xl"></i>
+                                <p>Django</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 🚀 Projects Section -->
+        <section id="projects" class="py-20 md:py-24">
+            <h2 class="text-4xl font-bold text-center mb-12">Things I've Built</h2>
+            <div class="space-y-12">
+                <!-- Featured Project -->
+                <div class="bg-card dark:bg-slate-800 rounded-xl shadow-lg p-8">
+                    <h3 class="text-3xl font-bold mb-4 text-slate-900 dark:text-white">Featured Build</h3>
+                    <div class="flex flex-col md:flex-row items-center md:space-x-8">
+                        <img src="https://placehold.co/600x400/2E2E2E/FFFFFF?text=Featured+Project" alt="Featured Project" class="rounded-lg shadow-md mb-6 md:mb-0 w-full md:w-1/2">
+                        <div class="space-y-4 text-slate-900 dark:text-slate-300">
+                            <h4 class="text-2xl font-semibold">Project Title</h4>
+                            <p>Brief description of the featured project, highlighting its purpose, key features, and impact. This is where you showcase your best work and problem-solving skills.</p>
+                            <div class="flex flex-wrap gap-2 text-sm font-medium">
+                                <span class="bg-blue-200 text-blue-800 px-3 py-1 rounded-full">React</span>
+                                <span class="bg-green-200 text-green-800 px-3 py-1 rounded-full">Node.js</span>
+                                <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full">MongoDB</span>
+                            </div>
+                            <div class="flex space-x-4 pt-4">
+                                <a href="#" target="_blank" class="bg-orange-500 text-white px-6 py-2 rounded-lg font-semibold hover:bg-orange-600 transition-colors">
+                                    <i class="fas fa-play mr-2"></i>Live Demo
+                                </a>
+                                <a href="https://github.com/msreedevi659-lang" target="_blank" class="bg-gray-700 text-white px-6 py-2 rounded-lg font-semibold hover:bg-gray-800 transition-colors">
+                                    <i class="fab fa-github mr-2"></i>GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Placeholder Project 1 -->
+                    <div class="bg-card dark:bg-slate-800 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform cursor-pointer" onclick="toggleProjectModal('project1')">
+                        <img src="https://placehold.co/400x250/2E2E2E/FFFFFF?text=Project+1" alt="Project 1" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold mb-2 text-slate-900 dark:text-white">Project Title 1</h4>
+                            <p class="text-slate-700 dark:text-slate-400 text-sm mb-4">A brief description of the project.</p>
+                            <div class="flex flex-wrap gap-2 text-xs font-medium">
+                                <span class="bg-gray-200 text-gray-800 px-2 py-1 rounded-full">HTML</span>
+                                <span class="bg-gray-200 text-gray-800 px-2 py-1 rounded-full">CSS</span>
+                                <span class="bg-gray-200 text-gray-800 px-2 py-1 rounded-full">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Placeholder Project 2 -->
+                    <div class="bg-card dark:bg-slate-800 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform cursor-pointer" onclick="toggleProjectModal('project2')">
+                        <img src="https://placehold.co/400x250/2E2E2E/FFFFFF?text=Project+2" alt="Project 2" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold mb-2 text-slate-900 dark:text-white">Project Title 2</h4>
+                            <p class="text-slate-700 dark:text-slate-400 text-sm mb-4">A brief description of the project.</p>
+                            <div class="flex flex-wrap gap-2 text-xs font-medium">
+                                <span class="bg-gray-200 text-gray-800 px-2 py-1 rounded-full">Python</span>
+                                <span class="bg-gray-200 text-gray-800 px-2 py-1 rounded-full">Django</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Placeholder Project 3 -->
+                    <div class="bg-card dark:bg-slate-800 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform cursor-pointer" onclick="toggleProjectModal('project3')">
+                        <img src="https://placehold.co/400x250/2E2E2E/FFFFFF?text=Project+3" alt="Project 3" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold mb-2 text-slate-900 dark:text-white">Project Title 3</h4>
+                            <p class="text-slate-700 dark:text-slate-400 text-sm mb-4">A brief description of the project.</p>
+                            <div class="flex flex-wrap gap-2 text-xs font-medium">
+                                <span class="bg-gray-200 text-gray-800 px-2 py-1 rounded-full">React</span>
+                                <span class="bg-gray-200 text-gray-800 px-2 py-1 rounded-full">Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Placeholder Project 4 -->
+                    <div class="bg-card dark:bg-slate-800 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform cursor-pointer" onclick="toggleProjectModal('project4')">
+                        <img src="https://placehold.co/400x250/2E2E2E/FFFFFF?text=Project+4" alt="Project 4" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold mb-2 text-slate-900 dark:text-white">Project Title 4</h4>
+                            <p class="text-slate-700 dark:text-slate-400 text-sm mb-4">A brief description of the project.</p>
+                            <div class="flex flex-wrap gap-2 text-xs font-medium">
+                                <span class="bg-gray-200 text-gray-800 px-2 py-1 rounded-full">Vue.js</span>
+                                <span class="bg-gray-200 text-gray-800 px-2 py-1 rounded-full">Express.js</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Placeholder Project 5 -->
+                    <div class="bg-card dark:bg-slate-800 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform cursor-pointer" onclick="toggleProjectModal('project5')">
+                        <img src="https://placehold.co/400x250/2E2E2E/FFFFFF?text=Project+5" alt="Project 5" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold mb-2 text-slate-900 dark:text-white">Project Title 5</h4>
+                            <p class="text-slate-700 dark:text-slate-400 text-sm mb-4">A brief description of the project.</p>
+                            <div class="flex flex-wrap gap-2 text-xs font-medium">
+                                <span class="bg-gray-200 text-gray-800 px-2 py-1 rounded-full">Python</span>
+                                <span class="bg-gray-200 text-gray-800 px-2 py-1 rounded-full">Data Science</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 📬 Contact Section -->
+        <section id="contact" class="py-20 md:py-24">
+            <div class="bg-card dark:bg-slate-800 shadow-lg rounded-xl p-8 md:p-12">
+                <h2 class="text-4xl font-bold mb-4 text-center text-slate-900 dark:text-white">Let's Create Together</h2>
+                <p class="text-lg text-center mb-10 text-slate-700 dark:text-slate-400">Ready to connect? Fill out the form below or reach out directly.</p>
+
+                <div class="flex flex-col lg:flex-row lg:space-x-12">
+                    <!-- Contact Form -->
+                    <div class="lg:w-1/2">
+                        <form id="contact-form" action="https://formspree.io/f/youformid" method="POST" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-slate-700 dark:text-slate-200">Name</label>
+                                <input type="text" id="name" name="name" required class="mt-1 block w-full px-4 py-2 bg-slate-100 dark:bg-slate-700 rounded-md border border-slate-300 dark:border-slate-600 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent text-slate-900 dark:text-white">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-slate-700 dark:text-slate-200">Email</label>
+                                <input type="email" id="email" name="email" required class="mt-1 block w-full px-4 py-2 bg-slate-100 dark:bg-slate-700 rounded-md border border-slate-300 dark:border-slate-600 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent text-slate-900 dark:text-white">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-slate-700 dark:text-slate-200">Message</label>
+                                <textarea id="message" name="message" rows="4" required class="mt-1 block w-full px-4 py-2 bg-slate-100 dark:bg-slate-700 rounded-md border border-slate-300 dark:border-slate-600 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent text-slate-900 dark:text-white"></textarea>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <button type="submit" class="bg-orange-500 text-white px-6 py-3 rounded-lg font-semibold shadow-md hover:bg-orange-600 transition-colors">
+                                    Send Message
+                                </button>
+                                <span class="text-sm text-slate-700 dark:text-slate-400">Currently Available for New Opportunities</span>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="lg:w-1/2 mt-12 lg:mt-0 flex flex-col justify-center items-center lg:items-start">
+                        <div class="flex flex-col items-center lg:items-start space-y-4">
+                            <a href="mailto:msreedevi659@gmail.com" class="flex items-center space-x-2 text-slate-700 dark:text-slate-400 hover:text-accent transition-colors text-lg">
+                                <i class="fas fa-envelope text-2xl text-orange-500"></i>
+                                <span>msreedevi659@gmail.com</span>
+                            </a>
+                            <a href="https://github.com/msreedevi659-lang" target="_blank" class="flex items-center space-x-2 text-slate-700 dark:text-slate-400 hover:text-accent transition-colors text-lg">
+                                <i class="fab fa-github text-2xl text-orange-500"></i>
+                                <span>github.com/msreedevi659-lang</span>
+                            </a>
+                            <a href="#" target="_blank" class="flex items-center space-x-2 text-slate-700 dark:text-slate-400 hover:text-accent transition-colors text-lg">
+                                <i class="fab fa-linkedin text-2xl text-orange-500"></i>
+                                <span>linkedin.com/in/sreedevi</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-8 text-slate-500 text-sm">
+        <p>Built with ❤️ and Tailwind CSS.</p>
+    </footer>
+
+    <!-- JavaScript for typing effect and smooth scroll -->
+    <script>
+        const titles = ["Full-Stack Developer & Digital Problem Solver", "Crafting Web Experiences That Actually Work", "Code + Creativity = Digital Magic ✨"];
+        let titleIndex = 0;
+        let charIndex = 0;
+        const typingTextElement = document.getElementById('typing-text');
+        
+        function type() {
+            if (charIndex < titles[titleIndex].length) {
+                typingTextElement.textContent += titles[titleIndex].charAt(charIndex);
+                charIndex++;
+                setTimeout(type, 80);
+            } else {
+                setTimeout(erase, 2000);
+            }
+        }
+        
+        function erase() {
+            if (charIndex > 0) {
+                typingTextElement.textContent = titles[titleIndex].substring(0, charIndex - 1);
+                charIndex--;
+                setTimeout(erase, 40);
+            } else {
+                titleIndex = (titleIndex + 1) % titles.length;
+                setTimeout(type, 500);
+            }
+        }
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(type, 500);
+        });
+
+        // Mobile menu toggle
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+    </script>
+</body>
+</html>
